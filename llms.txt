@@ -11,7 +11,7 @@ Service area: centred on Tebrau, covering Johor Bahru and surrounding areas (Sku
 - [Chinese site (简体中文)](https://constancechan.my/zh/): same content in Simplified Chinese
 
 ## Area pages
-- [Johor Bahru](https://constancechan.my/areas/johor-bahru/): 15 current listings
+- [Johor Bahru](https://constancechan.my/areas/johor-bahru/): 14 current listings
 - [Masai](https://constancechan.my/areas/masai/): 8 current listings
 - [Skudai](https://constancechan.my/areas/skudai/): 8 current listings
 - [Tebrau](https://constancechan.my/areas/tebrau/): 6 current listings
